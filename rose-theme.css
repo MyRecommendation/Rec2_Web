@@ -69,3 +69,17 @@
   outline: 3px solid var(--pink-dark);
   outline-offset: 4px;
 }
+
+/* Instagram-led palette direction, 29 Nov 2026.
+   Working colors sampled from supplied campaign imagery; original Canva codes pending.
+   Dark blue is a functional text/contrast shade, not a separate brand blue. */
+:root {
+  --blue: #0078ff;
+  --blue-dark: #0057cc;
+  --green: #20cad3;
+  --rec-turquoise: #20cad3;
+}
+.home-hero h1 span { color: var(--blue); }
+.home-secondary, .home-text-link, .profile-text-link,
+.studio-link, .studio-bottom a, .profile-related { color: var(--blue-dark); }
+.nav-socials a:hover, .footer-socials a:hover { color: var(--rec-turquoise); }
