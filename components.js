@@ -36,7 +36,7 @@ gtag('config', 'G-9Q5V3WNLRG');
   <nav class="container">
     <div class="nav-left">
       <a href="${b}index.html" aria-label="REC home">
-        <img class="nav-logo-img" src="${b}images/shared/logo.webp" alt="REC app icon" />
+        <img class="nav-logo-img" src="${b}images/shared/rec-logo-dark.svg" width="1763" height="689" alt="REC - My Recommendation" />
       </a>
     </div>
     <div class="nav-right">
@@ -63,7 +63,7 @@ gtag('config', 'G-9Q5V3WNLRG');
     <div class="footer-grid">
       <div class="footer-col-brand">
         <a href="${b}index.html">
-          <img class="footer-logo" src="${b}images/shared/logo.webp" alt="REC app icon" />
+          <img class="footer-logo" src="${b}images/shared/rec-logo-white.svg" width="1763" height="689" alt="REC - My Recommendation" />
         </a>
         <p class="footer-desc">Discover and recommend top local service professionals in your community.</p>
         <div class="footer-socials">

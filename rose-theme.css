@@ -71,15 +71,19 @@
 }
 
 /* Instagram-led palette direction, 29 Nov 2026.
-   Working colors sampled from supplied campaign imagery; original Canva codes pending.
+   Exact fills from the approved rebuilt REC vector master.
    Dark blue is a functional text/contrast shade, not a separate brand blue. */
 :root {
-  --blue: #0078ff;
+  --blue: #006eff;
   --blue-dark: #0057cc;
-  --green: #20cad3;
-  --rec-turquoise: #20cad3;
+  --green: #00b98e;
+  --rec-turquoise: #00b98e;
 }
 .home-hero h1 span { color: var(--blue); }
 .home-secondary, .home-text-link, .profile-text-link,
 .studio-link, .studio-bottom a, .profile-related { color: var(--blue-dark); }
 .nav-socials a:hover, .footer-socials a:hover { color: var(--rec-turquoise); }
+
+/* REC vector logo: preserve proportions and readable header/footer sizing. */
+.nav-logo-img{height:48px!important;width:auto;max-width:155px;margin:0;display:block}
+.footer-logo{height:54px;width:auto;max-width:170px;display:block}
