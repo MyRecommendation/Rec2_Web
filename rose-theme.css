@@ -1,0 +1,71 @@
+/* REC rose accent, sampled from the supplied campaign image.
+   Keep the blue identity; use dark ink on rose for readable controls. */
+:root {
+  --pink: #ec9ca5;
+  --pink-hover: #e58b98;
+  --pink-dark: #96344e;
+  --pink-light: #fff0f3;
+  --pink-soft: #fff8fa;
+  --light-bg: var(--pink-soft);
+  --blue-light: var(--pink-light);
+}
+/* Shared actions and navigation. */
+.btn-blue, .ss-button, .guide-section .btn-blue {
+  background: var(--pink);
+  color: var(--navy);
+  box-shadow: 0 4px 14px #96344e20;
+}
+.btn-blue:hover, .ss-button:hover, .guide-section .btn-blue:hover {
+  background: var(--pink-hover);
+  color: var(--navy);
+  box-shadow: 0 6px 18px #96344e2b;
+}
+.nav-links > li > a:hover, .nav-links > li > a.active,
+.mobile-menu a:hover, .mobile-menu a.active { color: var(--pink-dark); }
+.rec-app-banner { border-bottom: 3px solid var(--pink); }
+.rec-app-banner a { color: var(--pink); }
+/* Soft washes across the homepage, profiles, studios, guides and events. */
+.home-hero, .profile-hero, .studio-hero, .guide-hero, .ss-hero,
+.page-hero, .svc-hero, .spotlight-hero {
+  background: linear-gradient(125deg, var(--pink-light), #fff 85%);
+}
+.home-discover .testimonials-section, .home-social, .guide-soft {
+  background: var(--pink-soft);
+}
+.home-search-section, .home-final, .profile-rec-cta, .studio-cta,
+.events-hero { background: var(--pink-light); }
+.home-eyebrow, .home-card-role, .profile-eyebrow, .studio-eyebrow,
+.guide-kicker, .ss-tag, .event-tag, .rec-community-eyebrow {
+  color: var(--pink-dark);
+}
+.home-partner .home-eyebrow { color: var(--pink); }
+.home-partner .btn-blue { color: var(--navy); }
+/* Teaching formats, selected tabs and recommendation accents. */
+.rec-card-tags span, .profile-tags li, .event-status {
+  background: var(--pink-light);
+  color: var(--pink-dark);
+}
+.home-step-number, .home-person-label .home-person-arrow {
+  background: var(--pink-light);
+  color: var(--pink-dark);
+}
+.home-explore a:hover, .studio-tabs a[aria-current="page"], .studio-tabs a:hover {
+  background: var(--pink-light);
+  color: var(--pink-dark);
+  border-color: var(--pink-dark);
+}
+.rec-card-rec, .profile-personality blockquote, .guide-note {
+  border-left-color: var(--pink);
+  background: var(--pink-soft);
+}
+.studio-step { border-top-color: var(--pink); }
+.guide-student-quote { background: var(--pink-light); }
+.rec-community-card { border-color: #efc7cf; }
+/* Retain blue headline emphasis and original photos, logos, medal colors.
+   A darker rose focus ring remains visible on white and blush surfaces. */
+.btn:focus-visible, .ss-button:focus-visible,
+.home-discover a:focus-visible, .home-discover summary:focus-visible,
+.rec-search :focus-visible, .rec-community-card a:focus-visible {
+  outline: 3px solid var(--pink-dark);
+  outline-offset: 4px;
+}
