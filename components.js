@@ -22,7 +22,7 @@ gtag('config', 'G-9Q5V3WNLRG');
   const isEvents      = p.includes('events.html');
   const isAbout       = p.includes('about-us');
   const isStudios = p.includes('studio-spotlights') || p.includes('yogasix') || p.includes('shred415') || p.includes('just-be-yoga') || p.includes('yoga-by-degrees') || p.includes('shyft-pilates') || p.includes('pure-barre-willowbrook') || p.includes('balance-yoga-pilates') || p.includes('saha-yoga') || p.includes('dripyoga-glen-ellyn') || p.includes('venom-lagree') || p.includes('field-house-middleton') || p.includes('club-pilates-westmont') || p.includes('karve-pilates-naperville') || p.includes('barre3-naperville') || p.includes('jetset-pilates-naperville');
-  const isInstructors = p.includes('spotlight.html') || /\/(paulina|jazmin-esparza|sam|chris-cundari|danai|joanna-moving-with-jo|madison|mel|nataly-vargas|claudine-beeson|steph-nash|heather-mccarthy|laila-hana|dani|kristen-richter|marlissa-hamgeri)\.html$/.test(p);
+  const isInstructors = p.includes('spotlight.html') || /\/(paulina|jazmin-esparza|sam|chris-cundari|danai|sue-l|joanna-moving-with-jo|madison|mel|nataly-vargas|claudine-beeson|steph-nash|heather-mccarthy|laila-hana|dani|kristen-richter|marlissa-hamgeri)\.html$/.test(p);
 
   function active(cond) { return cond ? ' class="active"' : ''; }
 
@@ -35,72 +35,12 @@ gtag('config', 'G-9Q5V3WNLRG');
   <div class="rec-app-banner"><div class="container rec-app-banner-inner"><span>Discover great people. Recommend your favorites.</span><a href="https://apps.apple.com/us/app/rec-my-recommendation/id6753791197" target="_blank" rel="noopener">Download the REC App ↗</a></div></div>
   <nav class="container">
     <div class="nav-left">
-      <a href="https://apps.apple.com/us/app/rec-my-recommendation/id6753791197" target="_blank">
+      <a href="${b}index.html" aria-label="REC home">
         <img class="nav-logo-img" src="${b}images/shared/logo.webp" alt="REC app icon" />
       </a>
     </div>
     <div class="nav-right">
-      <ul class="nav-links">
-        <li><a href="${b}index.html"${active(isHome)}>Home</a></li>
-        <li>
-          <a href="${b}spotlight.html"${active(isInstructors)}>Meet the Instructors <span style="font-size:9px;vertical-align:middle;" aria-hidden="true">&#9660;</span></a>
-          <ul aria-label="Instructor links">
-            <li><a href="${b}spotlight.html">All Instructors</a></li>
-            <li><a href="${b}marlissa-hamgeri.html">Marlissa Hamgeri</a></li>
-            <li><a href="${b}jazmin-esparza.html">Jazmin Esparza</a></li>
-            <li><a href="${b}paulina.html">Paulina</a></li>
-            <li><a href="${b}sam.html">Sam</a></li>
-            <li><a href="${b}sue-l.html">Sue L</a></li>
-            <li><a href="${b}chris-cundari.html">Chris Cundari</a></li>
-            <li><a href="${b}danai.html">Danai</a></li>
-            <li><a href="${b}madison.html">Madison</a></li><li><a href="${b}joanna-moving-with-jo.html">Joanna · Moving with Jo</a></li>
-            <li><a href="${b}mel.html">Mel</a></li>
-            <li><a href="${b}nataly-vargas.html">Nataly Vargas</a></li>
-            <li><a href="${b}claudine-beeson.html">Claudine Beeson</a></li>
-            <li><a href="${b}steph-nash.html">Steph Nash</a></li>
-            <li><a href="${b}heather-mccarthy.html">Heather McCarthy</a></li>
-            <li><a href="${b}laila-hana.html">Laila Hana</a></li>
-            <li><a href="${b}dani.html">Dani</a></li>
-            <li><a href="${b}kristen-richter.html">Kristen Richter</a></li>
-          </ul>
-        </li>
-<li>
-          <a href="${b}studio-spotlights.html"${active(isStudios)}>Studio Spotlights <span style="font-size:9px;vertical-align:middle;" aria-hidden="true">&#9660;</span></a>
-          <ul aria-label="Studio spotlights">
-            <li><a href="${b}studio-spotlights.html">All Studio Spotlights</a></li><li><a href="${b}karve-pilates-naperville.html">Karve Pilates</a></li><li><a href="${b}barre3-naperville.html">barre3 Naperville</a></li><li><a href="${b}jetset-pilates-naperville.html">JETSET Pilates Naperville</a></li>
-            <li><a href="${b}shyft-pilates.html">Shyft Pilates</a></li><li><a href="${b}pure-barre-willowbrook.html">Pure Barre Willowbrook</a></li><li><a href="${b}club-pilates-westmont.html">Club Pilates Westmont</a></li><li><a href="${b}balance-yoga-pilates.html">Balance Yoga + Pilates</a></li><li><a href="${b}saha-yoga.html">Saha Yoga Studio</a></li><li><a href="${b}dripyoga-glen-ellyn.html">DRIPYOGA Glen Ellyn</a></li><li><a href="${b}venom-lagree.html">Venom Lagree</a></li><li><a href="${b}field-house-middleton.html">Field House · Wisconsin</a></li>
-            <li><a href="${b}just-be-yoga.html">Just Be Yoga</a></li>
-            <li><a href="${b}yoga-by-degrees.html">Yoga by Degrees</a></li>
-            <li class="studio-submenu">
-              <a href="${b}yogasix.html">YogaSix <span aria-hidden="true">‹</span></a>
-              <ul aria-label="YogaSix locations">
-                <li><a href="${b}yogasix-naperville.html">YogaSix Naperville</a></li>
-                <li><a href="${b}yogasix-downers-grove.html">YogaSix Downers Grove</a></li>
-              </ul>
-            </li>
-            <li class="studio-submenu"><a href="${b}shred415.html">SHRED415 <span aria-hidden="true">‹</span></a><ul aria-label="SHRED415 locations"><li><a href="${b}shred415-naperville.html">SHRED415 Naperville</a></li><li><a href="${b}shred415-hinsdale.html">SHRED415 Hinsdale</a></li></ul></li>
-          </ul>
-        </li>
-        <li>
-          <a href="${b}app-info.html"${active(isAppInfo || isHowTo)}>App Info <span style="font-size:9px;vertical-align:middle;" aria-hidden="true">&#9660;</span></a>
-          <ul aria-label="REC app help">
-            <li><a href="${b}app-info.html">App Overview</a></li>
-            <li><a href="${b}how-to-use-rec.html"${active(isHowTo)}>How to Use REC</a></li>
-          </ul>
-        </li>
-        <li><a href="${b}about-us.html"${active(isAbout || isEvents)}>Who We Are</a><ul aria-label="REC community"><li><a href="${b}about-us.html">About REC</a></li><li><a href="${b}events.html"${active(isEvents)}>Events &amp; Community</a></li></ul></li>
-        <li>
-          <a href="${b}our-services.html"${active(isServices)}>Our Services <span style="font-size:9px;vertical-align:middle;">&#9660;</span></a>
-          <ul>
-            <li><a href="${b}services/fitness.html">Fitness</a></li>
-            <li><a href="${b}services/beauty-services.html">Beauty Services</a></li>
-            <li><a href="${b}services/sports.html">Sports</a></li>
-            <li><a href="${b}services/real-estate.html">Real Estate</a></li>
-            <li><a href="${b}services/legal-services.html">Legal Services</a></li>
-            <li><a href="${b}services/other.html">Other</a></li>
-          </ul>
-        </li>
-      </ul>
+      <ul class="nav-links"><li><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a></li><li><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a></li><li><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a></li><li><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a></li><li><a href="${b}about-us.html"${active(isAbout)}> About</a></li></ul>
       <div class="nav-socials">
         <a href="https://www.tiktok.com/@myrecommendationapp?_r=1&_t=ZP-978GpXikBrj" target="_blank" aria-label="TikTok">${tikTok}</a>
         <a href="https://www.instagram.com/myrecommendationapp" target="_blank" aria-label="Instagram">${ig}</a>
@@ -111,46 +51,7 @@ gtag('config', 'G-9Q5V3WNLRG');
       <span></span><span></span><span></span>
     </button>
   </nav>
-  <div class="mobile-menu" id="mob">
-    <a href="${b}index.html">Home</a>
-    <a href="${b}spotlight.html">Meet the Instructors</a>
-    <a href="${b}marlissa-hamgeri.html" class="sub">&#8250; Marlissa Hamgeri</a>
-    <a href="${b}jazmin-esparza.html" class="sub">&#8250; Jazmin Esparza</a>
-    <a href="${b}paulina.html" class="sub">&#8250; Paulina</a>
-    <a href="${b}sam.html" class="sub">&#8250; Sam</a>
-    <a href="${b}sue-l.html" class="sub">&#8250; Sue L</a>
-    <a href="${b}chris-cundari.html" class="sub">&#8250; Chris Cundari</a>
-    <a href="${b}danai.html" class="sub">&#8250; Danai</a>
-    <a href="${b}madison.html" class="sub">&#8250; Madison</a><a href="${b}joanna-moving-with-jo.html" class="sub">&#8250; Joanna · Moving with Jo</a>
-    <a href="${b}mel.html" class="sub">&#8250; Mel</a>
-    <a href="${b}nataly-vargas.html" class="sub">&#8250; Nataly Vargas</a>
-    <a href="${b}claudine-beeson.html" class="sub">&#8250; Claudine Beeson</a>
-    <a href="${b}steph-nash.html" class="sub">&#8250; Steph Nash</a>
-    <a href="${b}heather-mccarthy.html" class="sub">&#8250; Heather McCarthy</a>
-    <a href="${b}laila-hana.html" class="sub">&#8250; Laila Hana</a>
-    <a href="${b}dani.html" class="sub">&#8250; Dani</a>
-    <a href="${b}kristen-richter.html" class="sub">&#8250; Kristen Richter</a>
-    <a href="${b}studio-spotlights.html">Studio Spotlights</a><a class="sub" href="${b}karve-pilates-naperville.html">&#8250; Karve Pilates</a><a class="sub" href="${b}barre3-naperville.html">&#8250; barre3 Naperville</a><a class="sub" href="${b}jetset-pilates-naperville.html">&#8250; JETSET Pilates Naperville</a>
-    <a href="${b}shyft-pilates.html" class="sub">&#8250; Shyft Pilates</a><a href="${b}pure-barre-willowbrook.html" class="sub">&#8250; Pure Barre Willowbrook</a><a href="${b}club-pilates-westmont.html" class="sub">&#8250; Club Pilates Westmont</a><a href="${b}balance-yoga-pilates.html" class="sub">&#8250; Balance Yoga + Pilates</a><a href="${b}saha-yoga.html" class="sub">&#8250; Saha Yoga Studio</a><a href="${b}dripyoga-glen-ellyn.html" class="sub">&#8250; DRIPYOGA Glen Ellyn</a><a href="${b}venom-lagree.html" class="sub">&#8250; Venom Lagree</a><a href="${b}field-house-middleton.html" class="sub">&#8250; Field House · Wisconsin</a>
-    <a href="${b}just-be-yoga.html" class="sub">&#8250; Just Be Yoga</a>
-    <a href="${b}yoga-by-degrees.html" class="sub">&#8250; Yoga by Degrees</a>
-    <a href="${b}yogasix.html" class="sub">&#8250; YogaSix</a>
-    <a href="${b}yogasix-naperville.html" class="sub sub-location">&#8250; YogaSix Naperville</a>
-    <a href="${b}yogasix-downers-grove.html" class="sub sub-location">&#8250; YogaSix Downers Grove</a>
-    <a href="${b}shred415.html" class="sub">&#8250; SHRED415</a>
-    <a href="${b}shred415-naperville.html" class="sub sub-location">&#8250; SHRED415 Naperville</a>
-    <a href="${b}shred415-hinsdale.html" class="sub sub-location">&#8250; SHRED415 Hinsdale</a>
-    <a href="${b}app-info.html">App Info</a>
-    <a href="${b}about-us.html">Who We Are</a>
-    <a href="${b}our-services.html">Our Services</a>
-    <a href="${b}services/fitness.html" class="sub">&#8250; Fitness</a>
-    <a href="${b}services/beauty-services.html" class="sub">&#8250; Beauty Services</a>
-    <a href="${b}services/sports.html" class="sub">&#8250; Sports</a>
-    <a href="${b}services/real-estate.html" class="sub">&#8250; Real Estate</a>
-    <a href="${b}services/legal-services.html" class="sub">&#8250; Legal Services</a>
-    <a href="${b}services/other.html" class="sub">&#8250; Other</a>
-    <a href="${b}how-to-use-rec.html"${active(isHowTo)}>How to Use REC</a><a href="${b}events.html"${active(isEvents)}>Events &amp; Community</a>
-    <div class="mob-cta">
+  <div class="mobile-menu" id="mob"><a href="${b}index.html">Home</a><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a><a href="${b}about-us.html"${active(isAbout)}> About</a>    <div class="mob-cta">
       <a href="https://apps.apple.com/us/app/rec-my-recommendation/id6753791197" target="_blank" class="btn btn-blue" style="width:100%;justify-content:center;">Download App</a>
     </div>
   </div>
@@ -286,4 +187,16 @@ gtag('config', 'G-9Q5V3WNLRG');
   document.addEventListener('auxclick', function (event) {
     if (event.button === 1) handleLink(event);
   });
+})();
+
+// Consistent labels for external class links; retain each original destination and context.
+(function(){
+ const profile=document.querySelector('main[data-instructor-id]');
+ if(!profile)return;
+ profile.querySelectorAll('a.btn[data-rec-booking]').forEach(link=>{
+  const original=link.textContent.trim();
+  if(/inquir|private|contact/i.test(original))return;
+  link.setAttribute('aria-label',original.replace(/[↗↓→]/g,'').trim()+' — opens instructor or studio booking website');
+  link.textContent=link.hostname==='linktr.ee'?'View class & event links':/pilateswithnataly/.test(link.hostname)?'View classes & booking':'View studio schedule';
+ });
 })();
