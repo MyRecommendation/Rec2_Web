@@ -22,7 +22,7 @@ gtag('config', 'G-9Q5V3WNLRG');
   const isEvents      = p.includes('events.html');
   const isAbout       = p.includes('about-us');
   const isStudios = p.includes('studio-spotlights') || p.includes('yogasix') || p.includes('shred415') || p.includes('just-be-yoga') || p.includes('yoga-by-degrees') || p.includes('shyft-pilates') || p.includes('pure-barre-willowbrook') || p.includes('balance-yoga-pilates') || p.includes('saha-yoga') || p.includes('dripyoga-glen-ellyn') || p.includes('venom-lagree') || p.includes('field-house-middleton') || p.includes('club-pilates-westmont') || p.includes('karve-pilates-naperville') || p.includes('barre3-naperville') || p.includes('jetset-pilates-naperville');
-  const isInstructors = p.includes('spotlight.html') || /\/(paulina|jazmin-esparza|sam|chris-cundari|danai|sue-l|joanna-moving-with-jo|madison|mel|nataly-vargas|claudine-beeson|steph-nash|heather-mccarthy|laila-hana|dani|kristen-richter|marlissa-hamgeri)\.html$/.test(p);
+  const isInstructors = p.includes('spotlight.html') || /\/(paulina|jazmin-esparza|sam|chris-cundari|danai|toey|sue-l|joanna-moving-with-jo|madison|mel|nataly-vargas|claudine-beeson|steph-nash|heather-mccarthy|laila-hana|dani|kristen-richter|marlissa-hamgeri)\.html$/.test(p);
 
   function active(cond) { return cond ? ' class="active"' : ''; }
 
