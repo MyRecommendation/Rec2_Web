@@ -1,0 +1,277 @@
+{
+  "checked": "2026-12-12",
+  "studios": [
+    {
+      "studio": "yoga-by-degrees",
+      "source": "https://www.yogabydegrees.net/our-teachers/",
+      "names": [
+        "Allie Beyer",
+        "Amanda Roszkowski",
+        "Amber Deftos",
+        "Amy Scheiden",
+        "Andie Jelinek-Rhodes",
+        "Andrea Leppert",
+        "Andrea Munoz",
+        "Ava Guzman",
+        "Becky Leonard",
+        "Brian Marshall",
+        "Caitlin Coan",
+        "Camille Pye",
+        "Carla Schils",
+        "Carrie Grebel",
+        "Cate Busby",
+        "Cayla Fuechsl",
+        "Colleen LaConte",
+        "Daisy Lopez",
+        "Dani DiMatteo",
+        "Deania Macak",
+        "Denise So",
+        "Elizabeth Nesler",
+        "Emma Carlson",
+        "Erin Busse",
+        "Erin Dameron",
+        "Geraldina Vaicekauskiene",
+        "Gizel Schwartz",
+        "Gordy Schils",
+        "Holly King",
+        "Jane Kindlon",
+        "Jen Briguglio",
+        "Jenni Antonicic",
+        "Jenny Bergold",
+        "Jill Griffiths",
+        "Jill Lupescu",
+        "Julie Lomax",
+        "Juliet Low",
+        "Julio Garcia",
+        "Kareem Abdul-Jabbar",
+        "Kate Harris",
+        "Kathleen O\u2019Donnell",
+        "Katie Layden",
+        "Katie Oden",
+        "Katie Ostrowski",
+        "Kay Kabat",
+        "Kelly Kabialis",
+        "Krista Syrup",
+        "Kristin Sassi",
+        "Krystal Sanchez",
+        "Kyle Quarto",
+        "Lara Curtis",
+        "Laura Rogas",
+        "Lauren Maul",
+        "Lily Damanskis",
+        "Lisa Bremner",
+        "Liz Podogrodzki",
+        "Lola\u00a0DeLo",
+        "Margaret O\u2019Mullan",
+        "Marissa Rodriguez",
+        "Meagan Finucane",
+        "Meg Febel",
+        "Melissa Voetberg",
+        "Mena Troianiello",
+        "Mia Javanshad",
+        "Michelle Kenny",
+        "Michelle Lascari",
+        "Michelle Nunamaker",
+        "Mina Singer",
+        "Nadia Lagen",
+        "Nicki Thomas",
+        "Nikki Bergman",
+        "Pamela Blasi",
+        "Parna Mazumdar",
+        "Pat Shennan",
+        "Ruth Day",
+        "Ryann Pazar",
+        "Sabrina Panariella",
+        "Sara Falk",
+        "Sarah Acitelli",
+        "Sarah Allard",
+        "Stephanie Tenconi",
+        "Susannah Nolan",
+        "Tanya Sosnovsky",
+        "Tara Reynolds",
+        "Teresa Rizzo",
+        "Tony Gulley",
+        "Wendy Dunlap",
+        "Yvonne Oldaker"
+      ],
+      "scope_note": "Brand-wide teaching team; check the schedule for each location.",
+      "status": "published official names"
+    },
+    {
+      "studio": "yogasix-naperville",
+      "source": "https://www.yogasix.com/location/naperville",
+      "names": [
+        "Emily F.",
+        "Wren P.",
+        "Theresa W.",
+        "Renee B.",
+        "Grace B.",
+        "Ian D.",
+        "Olivia P.",
+        "Samantha K.",
+        "Beth T.",
+        "Derek J.",
+        "Emily M.",
+        "Carly C.",
+        "Thipa C."
+      ],
+      "scope_note": "",
+      "status": "published official names"
+    },
+    {
+      "studio": "just-be-yoga",
+      "source": "https://www.justbeyogastudio.net/our-team-1",
+      "names": [
+        "Brooke Hornbaker",
+        "BJ Rahn",
+        "Claudine Beeson",
+        "Sarah Lindgren",
+        "Kristin Louis",
+        "Valerie Schmit",
+        "Mary Mansfield",
+        "Shelly Walburn",
+        "Lauren Jackson"
+      ],
+      "scope_note": "",
+      "status": "published official names"
+    },
+    {
+      "studio": "karve-pilates-naperville",
+      "source": "https://karvepilates.com/meet-our-instructors",
+      "names": [
+        "Grayson Donachie",
+        "Ben Donachie",
+        "Delainey Gualandi",
+        "Brittany Patel",
+        "Madysen Groth",
+        "Karla Gomez James",
+        "Serenity Trieu"
+      ],
+      "scope_note": "",
+      "status": "published official names"
+    },
+    {
+      "studio": "saha-yoga",
+      "source": "https://sahayogastudio.com/teachers/",
+      "names": [
+        "Jeanne",
+        "Bernie",
+        "Erika",
+        "Inga",
+        "Ruth",
+        "Ellen",
+        "Mike",
+        "Cherise",
+        "Stefanie",
+        "Heather",
+        "Elizabeth"
+      ],
+      "scope_note": "",
+      "status": "published official names"
+    },
+    {
+      "studio": "pure-barre-willowbrook",
+      "source": "https://www.purebarre.com/location/willowbrook-il",
+      "names": [
+        "Jamie",
+        "Anna",
+        "Jamie V",
+        "Lisa",
+        "Maddie",
+        "Camille",
+        "Claire",
+        "Eunice",
+        "Fumiko",
+        "Kate"
+      ],
+      "scope_note": "",
+      "status": "published official names"
+    },
+    {
+      "studio": "balance-yoga-pilates",
+      "source": "https://www.balanceyogapilates.com/our-team",
+      "names": [
+        "Beth",
+        "Lisa",
+        "Amanda",
+        "Martha",
+        "Patti",
+        "Juliet",
+        "Alyssa",
+        "Amy",
+        "Katie",
+        "Donna",
+        "Joyce",
+        "Brooke",
+        "Gina",
+        "Caroline"
+      ],
+      "scope_note": "Teaching team only; administrative-only staff are not listed here.",
+      "status": "published official names"
+    },
+    {
+      "studio": "field-house-middleton",
+      "source": "https://www.fieldhouse-studio.com/about",
+      "names": [
+        "Bo",
+        "Emily"
+      ],
+      "scope_note": "Co-founders and instructors listed on the studio\u2019s About page; check the schedule for additional teachers.",
+      "status": "published official names"
+    },
+    {
+      "studio": "club-pilates-westmont",
+      "source": "https://www.clubpilates.com/location/westmont",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "yogasix-downers-grove",
+      "source": "https://www.yogasix.com/location/downers-grove",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "shred415-naperville",
+      "source": "https://shred415.com/locations/naperville/",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "shred415-hinsdale",
+      "source": "https://shred415.com/locations/hinsdale/",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "barre3-naperville",
+      "source": "https://barre3.com/studio-locations/naperville",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "dripyoga-glen-ellyn",
+      "source": "https://www.dripyogastudio.com/",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "venom-lagree",
+      "source": "https://www.venomlagree.com/",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "jetset-pilates-naperville",
+      "source": "https://jetsetpilates.com/il/naperville/schedule",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    },
+    {
+      "studio": "shyft-pilates",
+      "source": "https://www.shyftpilates.com/about",
+      "names": [],
+      "status": "full roster not verified; website/schedule link provided"
+    }
+  ]
+}
