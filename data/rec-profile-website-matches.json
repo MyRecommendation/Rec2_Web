@@ -1,0 +1,44 @@
+{
+  "checked": "2026-12-13",
+  "scope": "Approved self-created profiles matched by business name at familiar studios. Profiles without business names may not appear in this audit.",
+  "matches": [
+    {
+      "name": "Jen B",
+      "website_page": "jen-briguglio.html"
+    },
+    {
+      "name": "Krystal Sanchez",
+      "website_page": "krystal-sanchez.html"
+    },
+    {
+      "name": "Sam K",
+      "website_page": "sam.html"
+    },
+    {
+      "name": "Danai Siaylou",
+      "website_page": "danai.html"
+    },
+    {
+      "name": "Kristen Richter",
+      "website_page": "kristen-richter.html"
+    },
+    {
+      "name": "heather mccarthy",
+      "website_page": "heather-mccarthy.html"
+    },
+    {
+      "name": "Steph",
+      "website_page": "steph-nash.html"
+    },
+    {
+      "name": "Claudine Beeson",
+      "website_page": "claudine-beeson.html"
+    },
+    {
+      "name": "Serafina Barnes",
+      "website_page": "serafina-barnes.html"
+    }
+  ],
+  "excluded": "Non-instructor account and profiles not self-created.",
+  "photos": "Serafina image from her public REC profile, website use authorized by Jim."
+}
