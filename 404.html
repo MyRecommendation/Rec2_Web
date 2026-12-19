@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+// Recover only the privacy link with an accidental leading space.
+if (window.location.pathname === "/%20privacy-policy.html") {
+  window.location.replace("/privacy-policy.html" + window.location.search + window.location.hash);
+}
+</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <!-- Base href ensures CSS/images/JS resolve from root even at /u/:id paths -->
