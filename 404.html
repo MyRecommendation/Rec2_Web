@@ -2,10 +2,26 @@
 <html lang="en">
 <head>
 <script>
-// Recover only the privacy link with an accidental leading space.
-if (window.location.pathname === "/%20privacy-policy.html") {
-  window.location.replace("/privacy-policy.html" + window.location.search + window.location.hash);
-}
+// Exact legacy URL recovery only; leave all other routes (including /u/) unchanged.
+(function () {
+  var redirects = {
+    "/about-us": "/about-us.html",
+    "/our-services": "/our-services.html",
+    "/terms-conditions": "/terms.html",
+    "/golf-beverage-cart-attendant": "/services/golf-cart.html",
+    "/weekend-lineup": "/weekend-lineup.html",
+    "/yoga-instructor-page": "/services/yoga-instructor.html"
+  };
+  var path = window.location.pathname;
+  if (path === "/%20privacy-policy.html") {
+    window.location.replace("/privacy-policy.html" + window.location.search + window.location.hash);
+    return;
+  }
+  var normalized = path.replace(/\/$/, "");
+  if (Object.prototype.hasOwnProperty.call(redirects, normalized)) {
+    window.location.replace(redirects[normalized] + window.location.search + window.location.hash);
+  }
+}());
 </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
