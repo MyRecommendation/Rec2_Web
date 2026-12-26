@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://myrecommendation.com/</loc>
+    <loc>https://myrecommendation.com/</loc><lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -95,7 +95,7 @@
   <url><loc>https://myrecommendation.com/spotlight.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://myrecommendation.com/jazmin-esparza.html</loc></url>
   <url><loc>https://myrecommendation.com/paulina.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://myrecommendation.com/sam.html</loc></url>
+  <url><loc>https://myrecommendation.com/sam.html</loc><lastmod>2026-12-26</lastmod></url>
   <url><loc>https://myrecommendation.com/chris-cundari.html</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://myrecommendation.com/danai.html</loc><lastmod>2026-11-01</lastmod></url>
   <url><loc>https://myrecommendation.com/madison.html</loc><lastmod>2026-11-25</lastmod></url>
@@ -129,7 +129,7 @@
 <url><loc>https://myrecommendation.com/barre3-naperville.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://myrecommendation.com/jetset-pilates-naperville.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://myrecommendation.com/sue-l.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/dripyoga-glen-ellyn.html</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://myrecommendation.com/dripyoga-glen-ellyn.html</loc><lastmod>2026-12-26</lastmod></url>
 <url><loc>https://myrecommendation.com/venom-lagree.html</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://myrecommendation.com/field-house-middleton.html</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://myrecommendation.com/events.html</loc><lastmod>2026-11-26</lastmod></url>
@@ -153,4 +153,5 @@
   <url><loc>https://myrecommendation.com/elena-v-jetset.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://myrecommendation.com/erika-kick-glow-lagree.html</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://myrecommendation.com/glow-lagree-st-charles.html</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://myrecommendation.com/rec-in-action.html</loc><lastmod>2026-12-26</lastmod></url>
 </urlset>
