@@ -22,6 +22,7 @@ gtag('config', 'G-9Q5V3WNLRG');
   const isGiveaways   = p.includes('giveaways.html');
   const isEvents      = p.includes('events.html');
   const isAbout       = p.includes('about-us');
+  const isRecAction   = p.includes('rec-in-action.html');
   const isStudios = p.includes('sculpted-by-lagree') || p.includes('studio-spotlights') || p.includes('yogasix') || p.includes('shred415') || p.includes('just-be-yoga') || p.includes('yoga-by-degrees') || p.includes('shyft-pilates') || p.includes('pure-barre-willowbrook') || p.includes('balance-yoga-pilates') || p.includes('saha-yoga') || p.includes('dripyoga-glen-ellyn') || p.includes('venom-lagree') || p.includes('field-house-middleton') || p.includes('club-pilates-westmont') || p.includes('karve-pilates-naperville') || p.includes('barre3-naperville') || p.includes('jetset-pilates-naperville');
   const isInstructors = !!document.querySelector('main[data-instructor-id]') || p.includes('spotlight.html') || /\/(paulina|jazmin-esparza|sam|chris-cundari|danai|toey|sue-l|joanna-moving-with-jo|madison|mel|nataly-vargas|claudine-beeson|steph-nash|heather-mccarthy|laila-hana|dani|kristen-richter|marlissa-hamgeri)\.html$/.test(p);
 
@@ -52,7 +53,7 @@ gtag('config', 'G-9Q5V3WNLRG');
       <span></span><span></span><span></span>
     </button>
   </nav>
-  <div class="mobile-menu" id="mob"><a href="${b}index.html">Home</a><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a><a href="${b}giveaways.html"${active(isGiveaways)}> Giveaways</a><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a><a href="${b}about-us.html"${active(isAbout)}> About</a>    <div class="mob-cta">
+  <div class="mobile-menu" id="mob"><a href="${b}index.html">Home</a><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a><a href="${b}giveaways.html"${active(isGiveaways)}> Giveaways</a><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a><a href="${b}rec-in-action.html"${active(isRecAction)}> REC in Action</a><a href="${b}about-us.html"${active(isAbout)}> About</a>    <div class="mob-cta">
       <a href="https://apps.apple.com/us/app/rec-my-recommendation/id6753791197" target="_blank" class="btn btn-blue" style="width:100%;justify-content:center;">Download App</a>
     </div>
   </div>
@@ -82,7 +83,7 @@ gtag('config', 'G-9Q5V3WNLRG');
           <li><a href="${b}app-info.html">App Info</a></li>
           <li><a href="${b}careers.html">Careers &amp; Internships</a></li>
           <li><a href="${b}terms.html">Terms & Conditions</a></li>
-          <li><a href="${b}how-to-use-rec.html">How to Use REC</a></li><li><a href="${b}events.html">Events &amp; Community</a></li><li><a href="${b}giveaways.html">Giveaways</a></li>
+          <li><a href="${b}how-to-use-rec.html">How to Use REC</a></li><li><a href="${b}rec-in-action.html">REC in Action</a></li><li><a href="${b}events.html">Events &amp; Community</a></li><li><a href="${b}giveaways.html">Giveaways</a></li>
         </ul>
       </div>
       
