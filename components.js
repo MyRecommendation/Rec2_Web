@@ -43,7 +43,7 @@ gtag('config', 'G-9Q5V3WNLRG');
       </a>
     </div>
     <div class="nav-right">
-      <ul class="nav-links"><li><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a></li><li><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a></li><li><a href="${b}giveaways.html"${active(isGiveaways)}> Giveaways</a></li><li><a href="${b}weekend-lineup.html"${active(isWeekendLineup)}> Weekend Lineup</a></li><li><a href="${b}weekend-lineup.html"${active(isWeekendLineup)}> Weekend Lineup</a><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a></li><li><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a></li><li><a href="${b}about-us.html"${active(isAbout)}> About</a></li></ul>
+      <ul class="nav-links"><li><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a></li><li><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a></li><li><a href="${b}giveaways.html"${active(isGiveaways)}> Giveaways</a></li><li><a href="${b}weekend-lineup.html"${active(isWeekendLineup)}> Weekend Lineup</a></li><li><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a></li><li><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a></li><li><a href="${b}about-us.html"${active(isAbout)}> About</a></li></ul>
       <div class="nav-socials">
         <a href="https://www.tiktok.com/@myrecommendationapp?_r=1&_t=ZP-978GpXikBrj" target="_blank" aria-label="TikTok">${tikTok}</a>
         <a href="https://www.instagram.com/myrecommendationapp" target="_blank" aria-label="Instagram">${ig}</a>
@@ -54,7 +54,7 @@ gtag('config', 'G-9Q5V3WNLRG');
       <span></span><span></span><span></span>
     </button>
   </nav>
-  <div class="mobile-menu" id="mob"><a href="${b}index.html">Home</a><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a><a href="${b}giveaways.html"${active(isGiveaways)}> Giveaways</a><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a><a href="${b}rec-in-action.html"${active(isRecAction)}> REC in Action</a><a href="${b}about-us.html"${active(isAbout)}> About</a>    <div class="mob-cta">
+  <div class="mobile-menu" id="mob"><a href="${b}index.html">Home</a><a href="${b}spotlight.html"${active(isInstructors)}> Find Instructors</a><a href="${b}studio-spotlights.html"${active(isStudios)}> Studios</a><a href="${b}giveaways.html"${active(isGiveaways)}> Giveaways</a><a href="${b}weekend-lineup.html"${active(isWeekendLineup)}> Weekend Lineup</a><a href="${b}events.html"${active(isEvents)}> Events &amp; Community</a><a href="${b}how-to-use-rec.html"${active(isHowTo || isAppInfo)}> How REC Works</a><a href="${b}rec-in-action.html"${active(isRecAction)}> REC in Action</a><a href="${b}about-us.html"${active(isAbout)}> About</a>    <div class="mob-cta">
       <a href="https://apps.apple.com/us/app/rec-my-recommendation/id6753791197" target="_blank" class="btn btn-blue" style="width:100%;justify-content:center;">Download App</a>
     </div>
   </div>
