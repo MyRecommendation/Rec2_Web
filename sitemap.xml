@@ -1,8 +1,8 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://myrecommendation.com/</loc><lastmod>2026-12-26</lastmod>
+    <loc>https://myrecommendation.com/</loc><lastmod>2027-01-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,59 +11,59 @@
     <loc>https://myrecommendation.com/our-services.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/app-info.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/about-us.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/beauty-services.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/fitness.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/sports.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/real-estate.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/legal-services.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/other.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/yoga-instructor.html</loc>
-    <lastmod>2026-11-25</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -72,87 +72,87 @@
     <loc>https://myrecommendation.com/services/nail-technician.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/bartender.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/services/golf-cart.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
+  <lastmod>2027-01-01</lastmod></url>
 
   <url>
     <loc>https://myrecommendation.com/terms.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
-  </url>
+  <lastmod>2026-12-19</lastmod></url>
 
-  <url><loc>https://myrecommendation.com/spotlight.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/jazmin-esparza.html</loc></url>
-  <url><loc>https://myrecommendation.com/paulina.html</loc><lastmod>2026-10-31</lastmod></url>
-  <url><loc>https://myrecommendation.com/sam.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://myrecommendation.com/chris-cundari.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://myrecommendation.com/danai.html</loc><lastmod>2026-11-01</lastmod></url>
-  <url><loc>https://myrecommendation.com/madison.html</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://myrecommendation.com/mel.html</loc></url>
-  <url><loc>https://myrecommendation.com/nataly-vargas.html</loc><lastmod>2026-11-01</lastmod></url>
-  <url><loc>https://myrecommendation.com/claudine-beeson.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/yogasix.html</loc><lastmod>2026-10-30</lastmod></url>
-<url><loc>https://myrecommendation.com/yogasix-naperville.html</loc><lastmod>2026-10-30</lastmod></url>
-<url><loc>https://myrecommendation.com/yogasix-downers-grove.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/studio-spotlights.html</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://myrecommendation.com/shred415.html</loc><lastmod>2026-10-30</lastmod></url>
-<url><loc>https://myrecommendation.com/shred415-naperville.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/shred415-hinsdale.html</loc><lastmod>2026-10-30</lastmod></url>
-<url><loc>https://myrecommendation.com/steph-nash.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/heather-mccarthy.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/laila-hana.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/dani.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/just-be-yoga.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/yoga-by-degrees.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/kristen-richter.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/first-yoga-class-naperville.html</loc><lastmod>2026-11-01</lastmod></url>
-<url><loc>https://myrecommendation.com/yoga-instructors-downers-grove.html</loc><lastmod>2026-11-01</lastmod></url>
-<url><loc>https://myrecommendation.com/pilates-lagree-near-naperville.html</loc><lastmod>2026-11-01</lastmod></url>
-<url><loc>https://myrecommendation.com/yoga-fitness-instructors-wheaton.html</loc><lastmod>2026-11-01</lastmod></url>
-<url><loc>https://myrecommendation.com/yoga-instructors-glen-ellyn-lisle.html</loc><lastmod>2026-11-01</lastmod></url>
-<url><loc>https://myrecommendation.com/marlissa-hamgeri.html</loc><lastmod>2026-11-25</lastmod></url><url><loc>https://myrecommendation.com/shyft-pilates.html</loc><lastmod>2026-11-25</lastmod></url><url><loc>https://myrecommendation.com/pure-barre-willowbrook.html</loc></url><url><loc>https://myrecommendation.com/balance-yoga-pilates.html</loc><lastmod>2026-11-24</lastmod></url>
-<url><loc>https://myrecommendation.com/saha-yoga.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/how-to-use-rec.html</loc><lastmod>2026-11-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
-<url><loc>https://myrecommendation.com/club-pilates-westmont.html</loc><lastmod>2026-11-24</lastmod></url>
-<url><loc>https://myrecommendation.com/karve-pilates-naperville.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/barre3-naperville.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/jetset-pilates-naperville.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/sue-l.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/dripyoga-glen-ellyn.html</loc><lastmod>2026-12-26</lastmod></url>
-<url><loc>https://myrecommendation.com/venom-lagree.html</loc><lastmod>2026-11-25</lastmod></url>
-<url><loc>https://myrecommendation.com/field-house-middleton.html</loc><lastmod>2026-11-26</lastmod></url>
-<url><loc>https://myrecommendation.com/events.html</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://myrecommendation.com/joanna-moving-with-jo.html</loc><lastmod>2026-11-26</lastmod></url><url><loc>https://myrecommendation.com/toey.html</loc><lastmod>2026-11-29</lastmod></url><url><loc>https://myrecommendation.com/giveaways.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq></url><url><loc>https://myrecommendation.com/grayson-donachie.html</loc></url><url><loc>https://myrecommendation.com/ben-donachie.html</loc></url><url><loc>https://myrecommendation.com/delainey-gualandi.html</loc></url><url><loc>https://myrecommendation.com/brittany-patel.html</loc></url><url><loc>https://myrecommendation.com/madysen-groth.html</loc></url><url><loc>https://myrecommendation.com/karla-gomez-james.html</loc></url><url><loc>https://myrecommendation.com/serenity-trieu.html</loc></url><url><loc>https://myrecommendation.com/andie-jelinek-rhodes.html</loc></url><url><loc>https://myrecommendation.com/jen-briguglio.html</loc></url><url><loc>https://myrecommendation.com/melissa-voetberg.html</loc></url><url><loc>https://myrecommendation.com/krystal-sanchez.html</loc></url><url><loc>https://myrecommendation.com/theresa-w.html</loc></url><url><loc>https://myrecommendation.com/serafina-barnes.html</loc></url>  <url><loc>https://myrecommendation.com/amy-p-shred415.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/jenelle-j-venom.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/johanna-s-yogasix.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/jamie-pure-barre.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/corrin-s-jetset.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/kimmy-g-shred415.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/isabelle-shyft.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/kelly-s-shred415.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/gizel-s-ybd.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/emily-f-yogasix.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/hope-s-drip.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/corepower-yoga-hinsdale.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/club-pilates-elmhurst.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/weekend-lineup.html</loc><lastmod>2026-12-27</lastmod></url>
-<url><loc>https://myrecommendation.com/sammy-cuddalore.html</loc></url><url><loc>https://myrecommendation.com/sculpted-by-lagree-wheaton.html</loc></url>
-  <url><loc>https://myrecommendation.com/jax-corepower-la-grange.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/corepower-yoga-la-grange.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/elena-v-jetset.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/erika-kick-glow-lagree.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/glow-lagree-st-charles.html</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://myrecommendation.com/rec-in-action.html</loc><lastmod>2026-12-26</lastmod></url>
-  <url><loc>https://myrecommendation.com/j-fit-naperville.html</loc><lastmod>2026-12-27</lastmod></url>
-</urlset>
+  <url><loc>https://myrecommendation.com/spotlight.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/jazmin-esparza.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/paulina.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/sam.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/chris-cundari.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/danai.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/madison.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/mel.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/nataly-vargas.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/claudine-beeson.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/yogasix.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/yogasix-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/yogasix-downers-grove.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/studio-spotlights.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/shred415.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/shred415-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/shred415-hinsdale.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/steph-nash.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/heather-mccarthy.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/laila-hana.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/dani.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/just-be-yoga.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/yoga-by-degrees.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/kristen-richter.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/first-yoga-class-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/yoga-instructors-downers-grove.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/pilates-lagree-near-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/yoga-fitness-instructors-wheaton.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/yoga-instructors-glen-ellyn-lisle.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/marlissa-hamgeri.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/shyft-pilates.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/pure-barre-willowbrook.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/balance-yoga-pilates.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/saha-yoga.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/how-to-use-rec.html</loc><lastmod>2027-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<url><loc>https://myrecommendation.com/club-pilates-westmont.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/karve-pilates-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/barre3-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/jetset-pilates-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/sue-l.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/dripyoga-glen-ellyn.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/venom-lagree.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/field-house-middleton.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/events.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/joanna-moving-with-jo.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/toey.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/giveaways.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq></url><url><loc>https://myrecommendation.com/grayson-donachie.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/ben-donachie.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/delainey-gualandi.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/brittany-patel.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/madysen-groth.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/karla-gomez-james.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/serenity-trieu.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/andie-jelinek-rhodes.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/jen-briguglio.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/melissa-voetberg.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/krystal-sanchez.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/theresa-w.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/serafina-barnes.html</loc><lastmod>2027-01-01</lastmod></url>  <url><loc>https://myrecommendation.com/amy-p-shred415.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/jenelle-j-venom.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/johanna-s-yogasix.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/jamie-pure-barre.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/corrin-s-jetset.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/kimmy-g-shred415.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/isabelle-shyft.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/kelly-s-shred415.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/gizel-s-ybd.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/emily-f-yogasix.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/hope-s-drip.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/corepower-yoga-hinsdale.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/club-pilates-elmhurst.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/weekend-lineup.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/sammy-cuddalore.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/sculpted-by-lagree-wheaton.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/jax-corepower-la-grange.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/corepower-yoga-la-grange.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/elena-v-jetset.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/erika-kick-glow-lagree.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/glow-lagree-st-charles.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/rec-in-action.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://myrecommendation.com/j-fit-naperville.html</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://myrecommendation.com/careers.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/privacy-policy.html</loc><lastmod>2026-12-19</lastmod></url><url><loc>https://myrecommendation.com/yoga-sculpt-instructors.html</loc><lastmod>2027-01-01</lastmod></url><url><loc>https://myrecommendation.com/hinsdale-yoga-fitness-instructors.html</loc><lastmod>2027-01-01</lastmod></url></urlset>
