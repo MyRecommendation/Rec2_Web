@@ -1,0 +1,922 @@
+{
+  "about-us.html": {
+    "kind": "page",
+    "title": "Who We Are – My Recommendation",
+    "description": "Learn about the people and mission behind My Recommendation — the app built to help you discover and recognize great service professionals.",
+    "url": "https://myrecommendation.com/about-us.html",
+    "name": "It's All About the People"
+  },
+  "amy-p-shred415.html": {
+    "kind": "instructor",
+    "title": "Amy P at Shred415 in Naperville | REC",
+    "description": "Find Total Body with Amy P in Naperville and check the current Shred415 schedule.",
+    "url": "https://myrecommendation.com/amy-p-shred415.html",
+    "name": "Amy P"
+  },
+  "andie-jelinek-rhodes.html": {
+    "kind": "instructor",
+    "title": "Andie Jelinek-Rhodes, Yoga instructor at Yoga By Degrees | REC",
+    "description": "Meet Andie Jelinek-Rhodes at Yoga By Degrees. Explore their teaching background, studio links, and how to leave a REC.",
+    "url": "https://myrecommendation.com/andie-jelinek-rhodes.html",
+    "name": "Andie Jelinek-Rhodes",
+    "image": "https://myrecommendation.com/images/instructors/rec-profiles/andie-jelinek-rhodes-web.webp",
+    "image_alt": "Andie Jelinek-Rhodes’s REC profile photo",
+    "width": 800,
+    "height": 1200
+  },
+  "app-info.html": {
+    "kind": "page",
+    "title": "App Info – My Recommendation",
+    "description": "The Rec App makes it easy to find and recommend great people. Connect with top-rated service professionals near you.",
+    "url": "https://myrecommendation.com/app-info.html",
+    "name": "The Rec App Makes It Easy to Find and Recommend Great People"
+  },
+  "balance-yoga-pilates.html": {
+    "kind": "studio",
+    "title": "Balance Yoga + Pilates in Glen Ellyn | Classes & Teachers | REC",
+    "description": "Meet Balance Yoga + Pilates in Glen Ellyn, Illinois. Explore class offerings, the people behind the studio, and official schedule and booking links.",
+    "url": "https://myrecommendation.com/balance-yoga-pilates.html",
+    "name": "Balance Yoga + Pilates",
+    "image": "https://myrecommendation.com/images/studios/balance/lounge.webp",
+    "image_alt": "Balance Yoga + Pilates lounge with a sofa, warm lamps, and the studio’s wall logo",
+    "width": 1400,
+    "height": 935
+  },
+  "barre3-naperville.html": {
+    "kind": "studio",
+    "title": "barre3 Naperville | Classes & Instructors | REC",
+    "description": "Explore barre3 Naperville, learn what to expect, meet the people behind the practice, and find current booking options in Naperville, Illinois.",
+    "url": "https://myrecommendation.com/barre3-naperville.html",
+    "name": "barre3 Naperville",
+    "image": "https://myrecommendation.com/images/studios/barre3-naperville/studio.webp",
+    "image_alt": "The bright reception and seating area at barre3 Naperville",
+    "width": 1000,
+    "height": 667
+  },
+  "ben-donachie.html": {
+    "kind": "instructor",
+    "title": "Ben Donachie, Pilates Instructor at Karve Pilates Naperville | REC",
+    "description": "Meet Ben Donachie, co-founder and pilates instructor at Karve Pilates in Naperville. Explore the studio, teaching background, and class schedule.",
+    "url": "https://myrecommendation.com/ben-donachie.html",
+    "name": "Ben Donachie"
+  },
+  "brittany-patel.html": {
+    "kind": "instructor",
+    "title": "Brittany Patel, Pilates Instructor at Karve Pilates Naperville | REC",
+    "description": "Meet Brittany Patel, classical pilates instructor at Karve Pilates in Naperville. Explore the studio, teaching background, and class schedule.",
+    "url": "https://myrecommendation.com/brittany-patel.html",
+    "name": "Brittany Patel"
+  },
+  "careers.html": {
+    "kind": "page",
+    "title": "Careers & Internships | REC — My Recommendation",
+    "description": "Explore REC internships in content creation, frontend development and backend development. View role details and apply through Handshake.",
+    "url": "https://myrecommendation.com/careers.html",
+    "name": "Help great people get recognized."
+  },
+  "chris-cundari.html": {
+    "kind": "instructor",
+    "title": "Chris Cundari — Fitness Coach in Aurora, IL | REC",
+    "description": "Meet Chris Cundari, owner and lead instructor at Delta Sport Fitness & Nutrition in Aurora. Explore his coaching background and training links.",
+    "url": "https://myrecommendation.com/chris-cundari.html",
+    "name": "Chris Cundari",
+    "image": "https://myrecommendation.com/images/instructors/chris/portrait.webp",
+    "image_alt": "Chris Cundari at Delta Sport Fitness and Nutrition",
+    "width": 1024,
+    "height": 683
+  },
+  "claudine-beeson.html": {
+    "kind": "instructor",
+    "title": "Claudine Beeson — Yoga Teacher in Naperville & Downers Grove | REC",
+    "description": "Meet Claudine Beeson, a yoga and fitness instructor in Naperville. Explore her teaching locations and read real recommendations on REC.",
+    "url": "https://myrecommendation.com/claudine-beeson.html",
+    "name": "Claudine Beeson",
+    "image": "https://myrecommendation.com/images/instructors/claudine/mbs-portrait-web.webp",
+    "image_alt": "Claudine Beeson smiling in a studio portrait",
+    "width": 1000,
+    "height": 1500
+  },
+  "club-pilates-elmhurst.html": {
+    "kind": "studio",
+    "title": "Club Pilates Elmhurst | REC",
+    "description": "Find Pilates classes at Club Pilates in Elmhurst with Nataly Vargas.",
+    "url": "https://myrecommendation.com/club-pilates-elmhurst.html",
+    "name": "Club Pilates Elmhurst"
+  },
+  "club-pilates-westmont.html": {
+    "kind": "studio",
+    "title": "Club Pilates Westmont | Reformer Pilates & Instructors | REC",
+    "description": "Explore Club Pilates Westmont, find reformer Pilates classes and intro sessions, and celebrate the instructors who make your practice special.",
+    "url": "https://myrecommendation.com/club-pilates-westmont.html",
+    "name": "Club Pilates Westmont",
+    "image": "https://myrecommendation.com/images/studios/club-pilates-westmont/reformer.webp",
+    "image_alt": "Reformer Pilates practice with a small exercise ball",
+    "width": 1200,
+    "height": 688
+  },
+  "corepower-yoga-hinsdale.html": {
+    "kind": "studio",
+    "title": "CorePower Yoga Hinsdale | REC",
+    "description": "Find Yoga classes at CorePower Yoga in Hinsdale with Jazmin Esparza.",
+    "url": "https://myrecommendation.com/corepower-yoga-hinsdale.html",
+    "name": "CorePower Yoga Hinsdale"
+  },
+  "corepower-yoga-la-grange.html": {
+    "kind": "studio",
+    "title": "CorePower Yoga La Grange, IL | REC",
+    "description": "Find the CorePower Yoga La Grange schedule, studio address and Jax’s Yoga Sculpt profile.",
+    "url": "https://myrecommendation.com/corepower-yoga-la-grange.html",
+    "name": "CorePower Yoga La Grange"
+  },
+  "corrin-s-jetset.html": {
+    "kind": "instructor",
+    "title": "Corrin Smith, Pilates Instructor in Naperville | REC",
+    "description": "Meet Corrin Smith and find her Reformer classes at JETSET Pilates Naperville.",
+    "url": "https://myrecommendation.com/corrin-s-jetset.html",
+    "name": "Corrin Smith",
+    "image": "https://myrecommendation.com/images/instructors/corrin/portrait-web.webp",
+    "image_alt": "Corrin Smith, Pilates instructor at JETSET Naperville",
+    "width": 1143,
+    "height": 1600
+  },
+  "danai.html": {
+    "kind": "instructor",
+    "title": "Danai — Yoga Teacher in Downers Grove, IL | REC",
+    "description": "Meet Danai, lead teacher at YogaSix Downers Grove. Join her Mondays at 9 AM for Signature and noon for Sculpt. Explore her REC page and studio booking links.",
+    "url": "https://myrecommendation.com/danai.html",
+    "name": "Danai",
+    "image": "https://myrecommendation.com/images/instructors/danai/chair-pose-optimized.webp",
+    "image_alt": "Danai practicing chair pose outdoors",
+    "width": 800,
+    "height": 1200
+  },
+  "dani.html": {
+    "kind": "instructor",
+    "title": "Dani — Lagree & Yoga Sculpt Instructor in Warrenville & Wheaton | REC",
+    "description": "Meet Dani, a yoga instructor at Yoga by Degrees Wheaton. Explore studio information and recommend Dani on REC.",
+    "url": "https://myrecommendation.com/dani.html",
+    "name": "Dani",
+    "image": "https://myrecommendation.com/images/instructors/dani/spotlight-cover-optimized.webp",
+    "image_alt": "Dani at Venom Lagree in her original REC post",
+    "width": 675,
+    "height": 1200
+  },
+  "delainey-gualandi.html": {
+    "kind": "instructor",
+    "title": "Delainey Gualandi, Pilates Instructor at Karve Pilates Naperville | REC",
+    "description": "Meet Delainey Gualandi, classical pilates instructor at Karve Pilates in Naperville. Explore the studio, teaching background, and class schedule.",
+    "url": "https://myrecommendation.com/delainey-gualandi.html",
+    "name": "Delainey Gualandi"
+  },
+  "dripyoga-glen-ellyn.html": {
+    "kind": "studio",
+    "title": "DRIPYOGA Glen Ellyn | Yoga, Sculpt & Instructors | REC",
+    "description": "Meet DRIPYOGA in Glen Ellyn. Explore heated yoga, Sculpt and mat Pilates, discover Mel, Sam and Sue on REC, and find official studio booking links.",
+    "url": "https://myrecommendation.com/dripyoga-glen-ellyn.html",
+    "name": "DRIPYOGA",
+    "image": "https://myrecommendation.com/images/studios/dripyoga/studio.webp",
+    "image_alt": "DRIPYOGA’s practice room with mats, mirrors, disco balls, and low lighting",
+    "width": 1200,
+    "height": 800
+  },
+  "elena-v-jetset.html": {
+    "kind": "instructor",
+    "title": "Elena V., Pilates Instructor in Naperville | REC",
+    "description": "Meet Elena V. and find the JETSET Pilates Naperville schedule.",
+    "url": "https://myrecommendation.com/elena-v-jetset.html",
+    "name": "Elena V"
+  },
+  "emily-f-yogasix.html": {
+    "kind": "instructor",
+    "title": "Emily F. at YogaSix in Naperville | REC",
+    "description": "Find 108 Minutes of Calm with Emily F. in Naperville and check the current YogaSix schedule.",
+    "url": "https://myrecommendation.com/emily-f-yogasix.html",
+    "name": "Emily F"
+  },
+  "erika-kick-glow-lagree.html": {
+    "kind": "instructor",
+    "title": "Erika Kick, Lagree Instructor in St. Charles | REC",
+    "description": "Meet Erika Kick and find the official Glow Lagree St. Charles schedule.",
+    "url": "https://myrecommendation.com/erika-kick-glow-lagree.html",
+    "name": "Erika Kick"
+  },
+  "events.html": {
+    "kind": "page",
+    "title": "Events & Community | Naperville Fitness | REC",
+    "description": "Explore REC community highlights, including Fitness on the Green at Block 59 in Naperville with DRIPYOGA.",
+    "url": "https://myrecommendation.com/events.html",
+    "name": "Good movement. Great people. Shared moments.",
+    "image": "https://myrecommendation.com/images/events/block59/outdoor-yoga-web.webp",
+    "image_alt": "An outdoor yoga class spread across the Green at Block 59",
+    "width": 1200,
+    "height": 900
+  },
+  "field-house-middleton.html": {
+    "kind": "studio",
+    "title": "Field House Middleton | Pilates, Yoga & Madison | REC",
+    "description": "Meet Field House in Middleton near Madison, Wisconsin. Explore Pilates, yoga and strength classes, meet instructor Madison, and find the official schedule.",
+    "url": "https://myrecommendation.com/field-house-middleton.html",
+    "name": "Field House",
+    "image": "https://myrecommendation.com/images/instructors/madison/studio-orange.webp",
+    "image_alt": "Madison at Field House, with mats and class equipment in the studio",
+    "width": 900,
+    "height": 1199
+  },
+  "first-yoga-class-naperville.html": {
+    "kind": "page",
+    "title": "Your First Yoga Class in Naperville: What to Expect | REC",
+    "description": "New to yoga in Naperville? Learn what to ask before booking, what to bring, and how to explore local instructors and studio schedules.",
+    "url": "https://myrecommendation.com/first-yoga-class-naperville.html",
+    "name": "Your first yoga class in Naperville: what to expect."
+  },
+  "giveaways.html": {
+    "kind": "page",
+    "title": "Fitness Giveaways in Naperville & the Chicago Suburbs | REC",
+    "description": "Discover yoga, Pilates and fitness giveaways from REC and local studios near Naperville. See giveaway details, entry dates and past winners.",
+    "url": "https://myrecommendation.com/giveaways.html",
+    "name": "Your next favorite class. A little extra to love.",
+    "image": "https://myrecommendation.com/images/giveaways/pure-barre-willowbrook-dec2026.webp",
+    "image_alt": "Pure Barre Willowbrook giveaway: win one month of unlimited classes, a $189 value. December 29 through January 7; winner January 8. New members only, ages 18 and over; redeem by January 15, 2027. Entry details on Instagram.",
+    "width": 1080,
+    "height": 1350
+  },
+  "gizel-s-ybd.html": {
+    "kind": "instructor",
+    "title": "Gizel S at Yoga by Degrees in Wheaton | REC",
+    "description": "Find YBD 2/3 95 with Gizel S in Wheaton and check the current Yoga by Degrees schedule.",
+    "url": "https://myrecommendation.com/gizel-s-ybd.html",
+    "name": "Gizel S"
+  },
+  "glow-lagree-st-charles.html": {
+    "kind": "studio",
+    "title": "Glow Lagree St. Charles, IL | REC",
+    "description": "Explore Glow Lagree in St. Charles, find the official schedule and meet Erika Kick.",
+    "url": "https://myrecommendation.com/glow-lagree-st-charles.html",
+    "name": "Glow Lagree St. Charles"
+  },
+  "grayson-donachie.html": {
+    "kind": "instructor",
+    "title": "Grayson Donachie, Pilates Instructor at Karve Pilates Naperville | REC",
+    "description": "Meet Grayson Donachie, co-founder and pilates instructor at Karve Pilates in Naperville. Explore the studio, teaching background, and class schedule.",
+    "url": "https://myrecommendation.com/grayson-donachie.html",
+    "name": "Grayson Donachie"
+  },
+  "heather-mccarthy.html": {
+    "kind": "instructor",
+    "title": "Heather McCarthy — Personal Trainer & The SET Co-Owner | REC",
+    "description": "Meet Heather McCarthy, co-owner of The SET in Western Springs and instructor at SHRED415 Hinsdale. Explore her background and class booking links.",
+    "url": "https://myrecommendation.com/heather-mccarthy.html",
+    "name": "Heather McCarthy",
+    "image": "https://myrecommendation.com/images/instructors/heather/portrait.jpg",
+    "image_alt": "Heather McCarthy in her original trainer portrait from The SET",
+    "width": 307,
+    "height": 425
+  },
+  "hinsdale-yoga-fitness-instructors.html": {
+    "kind": "page",
+    "title": "Yoga & fitness instructors in Hinsdale | REC",
+    "description": "Explore Jazmin Esparza at CorePower Yoga and Kimmy G at SHRED415 Hinsdale. Find instructor profiles, arrival details and studio schedules.",
+    "url": "https://myrecommendation.com/hinsdale-yoga-fitness-instructors.html",
+    "name": "Yoga & fitness instructors in Hinsdale"
+  },
+  "hope-s-drip.html": {
+    "kind": "instructor",
+    "title": "Hope S at DRIPYOGA in Glen Ellyn | REC",
+    "description": "Find Hot Mat Pilates x Drip with Hope S in Glen Ellyn and check the current DRIPYOGA schedule.",
+    "url": "https://myrecommendation.com/hope-s-drip.html",
+    "name": "Hope S"
+  },
+  "how-to-use-rec.html": {
+    "kind": "page",
+    "title": "How to Use REC – My Recommendation",
+    "description": "Learn how to create your free REC profile and leave a recommendation with two quick video walkthroughs.",
+    "url": "https://myrecommendation.com/how-to-use-rec.html",
+    "name": "How to Use REC",
+    "image": "https://myrecommendation.com/images/recommendations/jazmin-maria.webp",
+    "image_alt": "A real recommendation on the REC app",
+    "width": 1206,
+    "height": 878
+  },
+  "index.html": {
+    "kind": "page",
+    "title": "Yoga, Pilates & Fitness Instructors in Naperville | REC",
+    "description": "Discover yoga, Pilates, Lagree, barre and fitness instructors in Naperville and nearby suburbs. Find your next favorite instructor with REC.",
+    "url": "https://myrecommendation.com/",
+    "name": "Find your next favorite instructor.",
+    "image": "https://myrecommendation.com/images/instructors/sam/yoga.webp",
+    "image_alt": "Sam practicing yoga in a bright studio",
+    "width": 1200,
+    "height": 1111
+  },
+  "isabelle-shyft.html": {
+    "kind": "instructor",
+    "title": "Isabelle at Shyft Pilates in Naperville | REC",
+    "description": "Find Mixed Level Reformer with Isabelle in Naperville and check the current Shyft Pilates schedule.",
+    "url": "https://myrecommendation.com/isabelle-shyft.html",
+    "name": "Isabelle"
+  },
+  "j-fit-naperville.html": {
+    "kind": "studio",
+    "title": "J-FIT Naperville | Personal Training & Small Group Fitness | REC",
+    "description": "Meet J-FIT and owner Jen Hoeft in Naperville, Illinois. Explore personal training, small-group fitness classes and book a free intro with the studio.",
+    "url": "https://myrecommendation.com/j-fit-naperville.html",
+    "name": "J-FIT Naperville",
+    "image": "https://myrecommendation.com/images/events/block59/jfit-group.webp",
+    "image_alt": "Group photo of J-FIT participants at Fitness on the Green at Block 59 in Naperville",
+    "width": 1200,
+    "height": 1155
+  },
+  "jamie-pure-barre.html": {
+    "kind": "instructor",
+    "title": "Jamie, Barre Instructor in Willowbrook | REC",
+    "description": "Meet Jamie, read Jim’s recommendation and find the Pure Barre Willowbrook schedule.",
+    "url": "https://myrecommendation.com/jamie-pure-barre.html",
+    "name": "Jamie"
+  },
+  "jax-corepower-la-grange.html": {
+    "kind": "instructor",
+    "title": "Jax, Yoga Sculpt Instructor in La Grange | REC",
+    "description": "Meet Jax, read Jim’s recommendation and find the CorePower Yoga La Grange schedule.",
+    "url": "https://myrecommendation.com/jax-corepower-la-grange.html",
+    "name": "Jax"
+  },
+  "jazmin-esparza.html": {
+    "kind": "instructor",
+    "title": "Jazmin Esparza — Yoga Teacher in Downers Grove | REC",
+    "description": "Meet Jazmin Esparza of Ritual Underground in Downers Grove, Illinois. Read Maria’s real REC recommendation and learn about Jazmin’s teaching.",
+    "url": "https://myrecommendation.com/jazmin-esparza.html",
+    "name": "Jazmin Esparza",
+    "image": "https://myrecommendation.com/images/instructor-photos/1-optimized.webp",
+    "image_alt": "Jazmin demonstrating a yoga balance pose outdoors",
+    "width": 830,
+    "height": 1200
+  },
+  "jen-briguglio.html": {
+    "kind": "instructor",
+    "title": "Jen Briguglio, Yoga Sculpt and fitness instructor at Yoga By Degrees | REC",
+    "description": "Meet Jen Briguglio at Yoga By Degrees. Explore their teaching background, studio links, and how to leave a REC.",
+    "url": "https://myrecommendation.com/jen-briguglio.html",
+    "name": "Jen Briguglio",
+    "image": "https://myrecommendation.com/images/instructors/rec-profiles/jen-briguglio.webp",
+    "image_alt": "Jen Briguglio’s REC profile photo",
+    "width": 675,
+    "height": 1200
+  },
+  "jenelle-j-venom.html": {
+    "kind": "instructor",
+    "title": "Jenelle J at Venom Lagree in Warrenville | REC",
+    "description": "Find Venom 45 with Jenelle J in Warrenville and check the current Venom Lagree schedule.",
+    "url": "https://myrecommendation.com/jenelle-j-venom.html",
+    "name": "Jenelle J"
+  },
+  "jetset-pilates-naperville.html": {
+    "kind": "studio",
+    "title": "JETSET Pilates Naperville | Classes & Instructors | REC",
+    "description": "Explore JETSET Pilates Naperville, learn what to expect, meet the people behind the practice, and find current booking options in Naperville, Illinois.",
+    "url": "https://myrecommendation.com/jetset-pilates-naperville.html",
+    "name": "JETSET Pilates Naperville"
+  },
+  "joanna-moving-with-jo.html": {
+    "kind": "instructor",
+    "title": "Joanna — Moving with Jo | Chicago Pilates Instructor | REC",
+    "description": "Meet Joanna of Moving with Jo, a comprehensively certified Pilates instructor in Chicago and the suburbs. Explore her class links and her post for REC.",
+    "url": "https://myrecommendation.com/joanna-moving-with-jo.html",
+    "name": "Joanna. Moving with Jo",
+    "image": "https://myrecommendation.com/images/instructors/joanna/portrait.webp",
+    "image_alt": "Joanna of Moving with Jo holding a Pilates ball",
+    "width": 1000,
+    "height": 1000
+  },
+  "johanna-s-yogasix.html": {
+    "kind": "instructor",
+    "title": "Johanna S. at YogaSix in Downers Grove | REC",
+    "description": "Find Y6 Power Flow with Johanna S. in Downers Grove and check the current YogaSix schedule.",
+    "url": "https://myrecommendation.com/johanna-s-yogasix.html",
+    "name": "Johanna S"
+  },
+  "just-be-yoga.html": {
+    "kind": "studio",
+    "title": "Just Be Yoga Studio Naperville — Classes & Instructors | REC",
+    "description": "Meet Just Be Yoga in Naperville, explore its instructors and read real REC recommendations. Visit the studio website for current classes.",
+    "url": "https://myrecommendation.com/just-be-yoga.html",
+    "name": "Just Be Yoga. Find your place on the mat",
+    "image": "https://myrecommendation.com/images/studios/just-be-yoga/studio.jpg",
+    "image_alt": "Students practicing together at Just Be Yoga Studio in Naperville",
+    "width": 728,
+    "height": 485
+  },
+  "karla-gomez-james.html": {
+    "kind": "instructor",
+    "title": "Karla Gomez James, Pilates Instructor at Karve Pilates Naperville | REC",
+    "description": "Meet Karla Gomez James, pilates instructor at Karve Pilates in Naperville. Explore the studio, teaching background, and class schedule.",
+    "url": "https://myrecommendation.com/karla-gomez-james.html",
+    "name": "Karla Gomez James"
+  },
+  "karve-pilates-naperville.html": {
+    "kind": "studio",
+    "title": "Karve Pilates | Classes & Instructors | REC",
+    "description": "Explore Karve Pilates, learn what to expect, meet the people behind the practice, and find current booking options in Naperville, Illinois.",
+    "url": "https://myrecommendation.com/karve-pilates-naperville.html",
+    "name": "Karve Pilates"
+  },
+  "kelly-s-shred415.html": {
+    "kind": "instructor",
+    "title": "Kelly S at Shred415 in Naperville | REC",
+    "description": "Find ShredRox with Kelly S in Naperville and check the current Shred415 schedule.",
+    "url": "https://myrecommendation.com/kelly-s-shred415.html",
+    "name": "Kelly S"
+  },
+  "kimmy-g-shred415.html": {
+    "kind": "instructor",
+    "title": "Kimmy G at Shred415 in Hinsdale | REC",
+    "description": "Find Total Body with Kimmy G in Hinsdale and check the current Shred415 schedule.",
+    "url": "https://myrecommendation.com/kimmy-g-shred415.html",
+    "name": "Kimmy G"
+  },
+  "kristen-richter.html": {
+    "kind": "instructor",
+    "title": "Kristen Richter — Venom Lagree Instructor in Warrenville & Wheaton | REC",
+    "description": "Meet Kristen Richter, a Venom Lagree instructor in Warrenville and Wheaton. Explore her coaching style, original REC post and booking links.",
+    "url": "https://myrecommendation.com/kristen-richter.html",
+    "name": "Kristen Richter",
+    "image": "https://myrecommendation.com/images/instructors/kristen/spotlight-cover.jpg",
+    "image_alt": "Kristen Richter wearing a headset at Venom Lagree in her original REC post",
+    "width": 536,
+    "height": 954
+  },
+  "krystal-sanchez.html": {
+    "kind": "instructor",
+    "title": "Krystal Sanchez, Yoga Sculpt instructor at Yoga By Degrees | REC",
+    "description": "Meet Krystal Sanchez at Yoga By Degrees. Explore their teaching background, studio links, and how to leave a REC.",
+    "url": "https://myrecommendation.com/krystal-sanchez.html",
+    "name": "Krystal Sanchez",
+    "image": "https://myrecommendation.com/images/instructors/rec-profiles/krystal-sanchez.webp",
+    "image_alt": "Krystal Sanchez’s REC profile photo",
+    "width": 830,
+    "height": 1200
+  },
+  "laila-hana.html": {
+    "kind": "instructor",
+    "title": "Laila Hana — Pilates, Barre & Aerial Instructor | Naperville REC",
+    "description": "Meet Laila Hana, a barre3 instructor in Naperville. Read her REC recommendation and explore her studio and Instagram links.",
+    "url": "https://myrecommendation.com/laila-hana.html",
+    "name": "Laila Hana",
+    "image": "https://myrecommendation.com/images/instructors/laila/portrait-original.webp",
+    "image_alt": "Portrait of Laila Hana, barre, Pilates and aerial instructor",
+    "width": 800,
+    "height": 1200
+  },
+  "madison.html": {
+    "kind": "instructor",
+    "title": "Madison — Pilates Instructor in Middleton, WI | REC",
+    "description": "Meet Madison, a Pilates instructor at Field House in Middleton, WI. Discover her athletic background, watch her REC story, and explore the studio schedule.",
+    "url": "https://myrecommendation.com/madison.html",
+    "name": "Madison",
+    "image": "https://myrecommendation.com/images/instructors/madison/portrait.webp",
+    "image_alt": "Madison, Pilates instructor at Field House in Middleton",
+    "width": 800,
+    "height": 1067
+  },
+  "madysen-groth.html": {
+    "kind": "instructor",
+    "title": "Madysen Groth, Pilates Instructor at Karve Pilates Naperville | REC",
+    "description": "Meet Madysen Groth, classical pilates instructor at Karve Pilates in Naperville. Explore the studio, teaching background, and class schedule.",
+    "url": "https://myrecommendation.com/madysen-groth.html",
+    "name": "Madysen Groth"
+  },
+  "marlissa-hamgeri.html": {
+    "kind": "instructor",
+    "title": "Marlissa Hamgeri | Pilates Instructor in Naperville | REC",
+    "description": "Meet Marlissa Hamgeri, owner and master Pilates instructor at Shyft Pilates in downtown Naperville. Explore her background and official studio booking links.",
+    "url": "https://myrecommendation.com/marlissa-hamgeri.html",
+    "name": "Marlissa Hamgeri"
+  },
+  "mel.html": {
+    "kind": "instructor",
+    "title": "Mel — Yoga Teacher in Lisle, Glen Ellyn & Wheaton | REC",
+    "description": "Meet Mel, a yoga teacher at Saha Yoga in Lisle, DRIPYOGA Glen Ellyn, and Studio 11 Wheaton. Watch her REC story and explore studio schedules.",
+    "url": "https://myrecommendation.com/mel.html",
+    "name": "Mel",
+    "image": "https://myrecommendation.com/images/instructors/mel/arm-balance.webp",
+    "image_alt": "Mel smiling while practicing an arm balance at DRIPYOGA",
+    "width": 1000,
+    "height": 1144
+  },
+  "melissa-voetberg.html": {
+    "kind": "instructor",
+    "title": "Melissa Voetberg, Yoga instructor at Yoga By Degrees | REC",
+    "description": "Meet Melissa Voetberg at Yoga By Degrees. Explore their teaching background, studio links, and how to leave a REC.",
+    "url": "https://myrecommendation.com/melissa-voetberg.html",
+    "name": "Melissa Voetberg"
+  },
+  "nataly-vargas.html": {
+    "kind": "instructor",
+    "title": "Nataly Vargas — Pilates Instructor in Oak Park, Villa Park & Chicago | REC",
+    "description": "Meet Nataly Vargas, a Pilates instructor teaching in Villa Park and Chicagoland. Explore her studio information and booking links.",
+    "url": "https://myrecommendation.com/nataly-vargas.html",
+    "name": "Nataly Vargas",
+    "image": "https://myrecommendation.com/images/instructors/nataly/side-plank-original.webp",
+    "image_alt": "Nataly Vargas holding a side plank with one arm raised",
+    "width": 1100,
+    "height": 1058
+  },
+  "our-services.html": {
+    "kind": "page",
+    "title": "Our Services – My Recommendation",
+    "description": "Discover and recommend top service providers near you — yoga instructors, bartenders, nail technicians, and more with the REC app.",
+    "url": "https://myrecommendation.com/our-services.html",
+    "name": "Discover and Recommend Top Service Providers Near You"
+  },
+  "paulina.html": {
+    "kind": "instructor",
+    "title": "Paulina Jacobs — SHRED415 Naperville & Style Creator | REC",
+    "description": "Meet Paulina Jacobs, SHRED415 Naperville instructor and fashion creator. Explore her classes, workout clips and shopping links.",
+    "url": "https://myrecommendation.com/paulina.html",
+    "name": "Paulina Jacobs",
+    "image": "https://myrecommendation.com/images/instructors/paulina/coaching.webp",
+    "image_alt": "Paulina wearing a SHRED415 top and headset in the studio",
+    "width": 1200,
+    "height": 1507
+  },
+  "pilates-lagree-near-naperville.html": {
+    "kind": "page",
+    "title": "Pilates, Lagree & Barre Instructors Near Naperville | REC",
+    "description": "Explore Pilates, Lagree, and barre instructors near Naperville, with REC profiles in Warrenville, Wheaton, Villa Park, and Naperville plus booking links.",
+    "url": "https://myrecommendation.com/pilates-lagree-near-naperville.html",
+    "name": "Meet Pilates, Lagree & barre instructors near Naperville.",
+    "image": "https://myrecommendation.com/images/studios/shyft/class.webp",
+    "image_alt": "Pilates class at Shyft in Naperville",
+    "width": 1200,
+    "height": 1114
+  },
+  "pure-barre-willowbrook.html": {
+    "kind": "studio",
+    "title": "Pure Barre Willowbrook | Barre Classes & Teachers | REC",
+    "description": "Explore Pure Barre Willowbrook, meet owner and teacher Jamie, compare barre class formats, and find official booking links in Willowbrook, Illinois.",
+    "url": "https://myrecommendation.com/pure-barre-willowbrook.html",
+    "name": "Pure Barre Willowbrook",
+    "image": "https://myrecommendation.com/images/studios/pure-barre-willowbrook/jamie.webp",
+    "image_alt": "Jamie, owner and teacher at Pure Barre Willowbrook",
+    "width": 780,
+    "height": 809
+  },
+  "rec-in-action.html": {
+    "kind": "page",
+    "title": "Yoga in Glen Ellyn: Discover DRIPYOGA with REC",
+    "description": "See how Chicago-area creator Marisa discovered yoga instructor Sam K at DRIPYOGA in Glen Ellyn using REC. Explore fitness classes in Chicago’s western suburbs.",
+    "url": "https://myrecommendation.com/rec-in-action.html",
+    "name": "Discovering DRIPYOGA in Glen Ellyn with REC",
+    "image": "https://myrecommendation.com/images/instructors/sam/yoga.webp",
+    "image_alt": "Yoga instructor Sam K practicing a side plank in a bright studio",
+    "width": 1200,
+    "height": 1111
+  },
+  "saha-yoga.html": {
+    "kind": "studio",
+    "title": "Saha Yoga Studio in Lisle | Classes & Teachers | REC",
+    "description": "Meet Saha Yoga Studio in Lisle, Illinois. Explore class offerings, the people behind the studio, and official schedule and booking links.",
+    "url": "https://myrecommendation.com/saha-yoga.html",
+    "name": "Saha Yoga Studio",
+    "image": "https://myrecommendation.com/images/studios/saha/practice-room.webp",
+    "image_alt": "Saha Yoga practice room with mirrors and soft lighting",
+    "width": 1050,
+    "height": 1400
+  },
+  "sam.html": {
+    "kind": "instructor",
+    "title": "Sam — Yoga Instructor in Naperville & Glen Ellyn | REC",
+    "description": "Meet Sam, a yoga teacher at YogaSix Naperville, DRIPYOGA Glen Ellyn, and CorePower Naperville. Read real recommendations and explore studio schedules.",
+    "url": "https://myrecommendation.com/sam.html",
+    "name": "Sam",
+    "image": "https://myrecommendation.com/images/instructors/sam/yoga.webp",
+    "image_alt": "Sam practicing an extended side angle yoga pose in a bright studio",
+    "width": 1200,
+    "height": 1111
+  },
+  "sammy-cuddalore.html": {
+    "kind": "instructor",
+    "title": "Sammy Cuddalore, Lagree Instructor at Sculpted by Lagree Wheaton | REC",
+    "description": "Meet Sammy Cuddalore, instructor and Wheaton studio manager at Sculpted by Lagree. Explore classes and read a real REC.",
+    "url": "https://myrecommendation.com/sammy-cuddalore.html",
+    "name": "Sammy Cuddalore",
+    "image": "https://myrecommendation.com/images/studios/sculpted/sammy.webp",
+    "image_alt": "Sammy Cuddalore, Lagree instructor and Wheaton studio manager",
+    "width": 904,
+    "height": 1228
+  },
+  "sculpted-by-lagree-wheaton.html": {
+    "kind": "studio",
+    "title": "Sculpted by Lagree Wheaton: Studio & Instructors | REC",
+    "description": "Explore Sculpted by Lagree Wheaton, meet manager and instructor Sammy Cuddalore, and find the official class schedule.",
+    "url": "https://myrecommendation.com/sculpted-by-lagree-wheaton.html",
+    "name": "Sculpted by Lagree",
+    "image": "https://myrecommendation.com/images/studios/sculpted/studio-web.webp",
+    "image_alt": "Megaformer machines inside Sculpted by Lagree",
+    "width": 1200,
+    "height": 1600
+  },
+  "serafina-barnes.html": {
+    "kind": "instructor",
+    "title": "Serafina Barnes, Fitness instructor at SHRED415 | REC",
+    "description": "Meet Serafina Barnes at SHRED415. Explore their teaching background, studio links, and how to leave a REC.",
+    "url": "https://myrecommendation.com/serafina-barnes.html",
+    "name": "Serafina Barnes",
+    "image": "https://myrecommendation.com/images/instructors/rec-profiles/serafina-barnes.webp",
+    "image_alt": "Serafina Barnes’s REC profile photo",
+    "width": 1003,
+    "height": 1200
+  },
+  "serenity-trieu.html": {
+    "kind": "instructor",
+    "title": "Serenity Trieu, Pilates Instructor at Karve Pilates Naperville | REC",
+    "description": "Meet Serenity Trieu, classical pilates instructor at Karve Pilates in Naperville. Explore the studio, teaching background, and class schedule.",
+    "url": "https://myrecommendation.com/serenity-trieu.html",
+    "name": "Serenity Trieu"
+  },
+  "services/bartender.html": {
+    "kind": "page",
+    "title": "Bartenders – My Recommendation",
+    "description": "Find and recommend outstanding bartenders near you with the REC app.",
+    "url": "https://myrecommendation.com/services/bartender.html",
+    "name": "Recommend the Bartenders Who Make Every Night Memorable"
+  },
+  "services/beauty-services.html": {
+    "kind": "page",
+    "title": "Beauty Services – My Recommendation",
+    "description": "Discover and recommend top nail technicians, hair stylists, and beauty professionals near you with the REC app.",
+    "url": "https://myrecommendation.com/services/beauty-services.html",
+    "name": "Find & Recommend Great Beauty Professionals"
+  },
+  "services/fitness.html": {
+    "kind": "page",
+    "title": "Fitness Instructors in Naperville & DuPage County | REC",
+    "description": "Find and recommend fitness instructors in Naperville and DuPage County. Explore yoga, Pilates, personal training and local studios with REC.",
+    "url": "https://myrecommendation.com/services/fitness.html",
+    "name": "Find Fitness Instructors in Naperville & DuPage County"
+  },
+  "services/golf-cart.html": {
+    "kind": "page",
+    "title": "Golf Cart Attendants – My Recommendation",
+    "description": "Find and recommend golf beverage cart attendants near you with the REC app.",
+    "url": "https://myrecommendation.com/services/golf-cart.html",
+    "name": "Recognize the Best Golf Beverage Cart Attendants on the Course"
+  },
+  "services/legal-services.html": {
+    "kind": "page",
+    "title": "Legal Services – My Recommendation",
+    "description": "Discover and recommend top lawyers, accountants, and legal professionals near you with the REC app.",
+    "url": "https://myrecommendation.com/services/legal-services.html",
+    "name": "Find & Recommend Great Legal & Financial Pros"
+  },
+  "services/nail-technician.html": {
+    "kind": "page",
+    "title": "Nail Technicians – My Recommendation",
+    "description": "Find and recommend talented nail technicians near you with the REC app.",
+    "url": "https://myrecommendation.com/services/nail-technician.html",
+    "name": "Discover Talented Nail Technicians in Your Area"
+  },
+  "services/other.html": {
+    "kind": "page",
+    "title": "Other Services – My Recommendation",
+    "description": "Discover and recommend top bartenders, waiters, and local service professionals near you with the REC app.",
+    "url": "https://myrecommendation.com/services/other.html",
+    "name": "Find & Recommend Great Service Professionals"
+  },
+  "services/real-estate.html": {
+    "kind": "page",
+    "title": "Real Estate – My Recommendation",
+    "description": "Discover and recommend top real estate agents, brokers, and leasing specialists near you with the REC app.",
+    "url": "https://myrecommendation.com/services/real-estate.html",
+    "name": "Find & Recommend Great Real Estate Professionals"
+  },
+  "services/sports.html": {
+    "kind": "page",
+    "title": "Sports – My Recommendation",
+    "description": "Discover and recommend top golf cart attendants, golf instructors, and sports professionals near you with the REC app.",
+    "url": "https://myrecommendation.com/services/sports.html",
+    "name": "Find & Recommend Great Sports Professionals"
+  },
+  "services/yoga-instructor.html": {
+    "kind": "page",
+    "title": "Yoga in Naperville: Classes, Studios & Instructors | REC",
+    "description": "Explore yoga in Naperville. Compare local studios and class styles, meet recommended instructors, and follow official schedules to find your next class.",
+    "url": "https://myrecommendation.com/services/yoga-instructor.html",
+    "name": "Yoga in Naperville. Find your next favorite instructor."
+  },
+  "shred415-hinsdale.html": {
+    "kind": "studio",
+    "title": "SHRED415 Hinsdale | Instructors & Class Booking | REC",
+    "description": "Explore SHRED415 Hinsdale, find the official class schedule, and recommend the instructor behind a great workout on REC.",
+    "url": "https://myrecommendation.com/shred415-hinsdale.html",
+    "name": "Find your next great workout. SHRED415 Hinsdale",
+    "image": "https://myrecommendation.com/images/instructors/heather/portrait.jpg",
+    "image_alt": "Heather McCarthy in her original portrait from The SET",
+    "width": 307,
+    "height": 425
+  },
+  "shred415-naperville.html": {
+    "kind": "studio",
+    "title": "SHRED415 Naperville | Instructors & Class Booking | REC",
+    "description": "Explore SHRED415 Naperville, find the official class schedule, and recommend the instructor behind a great workout on REC.",
+    "url": "https://myrecommendation.com/shred415-naperville.html",
+    "name": "Find your next great workout. SHRED415 Naperville",
+    "image": "https://myrecommendation.com/images/instructors/steph/portrait-original-optimized.webp",
+    "image_alt": "Steph Nash, owner and lead trainer at SHRED415 Naperville",
+    "width": 1200,
+    "height": 1131
+  },
+  "shred415.html": {
+    "kind": "studio",
+    "title": "SHRED415 Instructors & Studios: Naperville and Hinsdale | REC",
+    "description": "Explore SHRED415 on REC. Discover featured Naperville instructors, learn about the workout, and find official schedules for Naperville and Hinsdale.",
+    "url": "https://myrecommendation.com/shred415.html",
+    "name": "The workout brings you in. The people bring you back",
+    "image": "https://myrecommendation.com/images/instructors/steph/portrait-original-optimized.webp",
+    "image_alt": "Steph Nash, owner and lead trainer at SHRED415 Naperville",
+    "width": 1200,
+    "height": 1131
+  },
+  "shyft-pilates.html": {
+    "kind": "studio",
+    "title": "Shyft Pilates Naperville | Classes & Instructors | REC",
+    "description": "Explore Shyft Pilates in downtown Naperville, meet owner Marlissa Hamgeri, and find official links for reformer, mat Pilates, and private sessions.",
+    "url": "https://myrecommendation.com/shyft-pilates.html",
+    "name": "Shyft Pilates",
+    "image": "https://myrecommendation.com/images/studios/shyft/class.webp",
+    "image_alt": "A group class at Shyft Pilates in Naperville",
+    "width": 1200,
+    "height": 1114
+  },
+  "spotlight.html": {
+    "kind": "page",
+    "title": "Yoga, Pilates & Fitness Instructors Near Naperville | REC",
+    "description": "Meet yoga, Pilates, Lagree, barre and fitness instructors around Naperville and the western suburbs. Explore their REC profiles and recommendations.",
+    "url": "https://myrecommendation.com/spotlight.html",
+    "name": "Meet yoga, Pilates & fitness instructors.",
+    "image": "https://myrecommendation.com/images/studios/sculpted/sammy.webp",
+    "image_alt": "Sammy Cuddalore at Sculpted by Lagree",
+    "width": 904,
+    "height": 1228
+  },
+  "steph-nash.html": {
+    "kind": "instructor",
+    "title": "Steph Nash — Owner & Lead Trainer at SHRED415 Naperville | REC",
+    "description": "Meet Steph Nash, owner and lead trainer at SHRED415 Naperville. Explore her REC instructor page, connect on Instagram, and find the studio class schedule.",
+    "url": "https://myrecommendation.com/steph-nash.html",
+    "name": "Steph Nash",
+    "image": "https://myrecommendation.com/images/instructors/steph/portrait-original-optimized.webp",
+    "image_alt": "Steph Nash smiling in a SHRED415 top",
+    "width": 1200,
+    "height": 1131
+  },
+  "studio-spotlights.html": {
+    "kind": "page",
+    "title": "Yoga, Pilates & Fitness Studios Near Naperville | REC",
+    "description": "Explore yoga, Pilates, barre, Lagree and fitness studios in Naperville and Chicago's western suburbs. Find class schedules and meet local instructors.",
+    "url": "https://myrecommendation.com/studio-spotlights.html",
+    "name": "Studio Spotlights",
+    "image": "https://myrecommendation.com/images/studios/yoga-by-degrees/class-optimized.webp",
+    "image_alt": "A class practicing together at Yoga by Degrees",
+    "width": 1200,
+    "height": 606
+  },
+  "sue-l.html": {
+    "kind": "instructor",
+    "title": "Sue L — Yoga Instructor in Naperville & Glen Ellyn | REC",
+    "description": "Meet Sue L, explore her yoga teaching story, watch her original REC story, and find CorePower Naperville South and DRIPYOGA studio links.",
+    "url": "https://myrecommendation.com/sue-l.html",
+    "name": "Sue L",
+    "image": "https://myrecommendation.com/images/instructors/sue/reel-cover.jpg",
+    "image_alt": "Meet Sue Lee: original REC reel cover showing Sue practicing yoga and naming CorePower Yoga and Drip Yoga Studio",
+    "width": 361,
+    "height": 640
+  },
+  "theresa-w.html": {
+    "kind": "instructor",
+    "title": "Theresa W., Yoga instructor at YogaSix Naperville | REC",
+    "description": "Meet Theresa W. at YogaSix Naperville. Explore their teaching background, studio links, and how to leave a REC.",
+    "url": "https://myrecommendation.com/theresa-w.html",
+    "name": "Theresa W"
+  },
+  "toey.html": {
+    "kind": "instructor",
+    "title": "Toey — Yoga Instructor in Naperville | REC",
+    "description": "Meet Toey of Yoga Kru Toey, a yoga instructor in the Naperville community. Explore her practice in photos and connect with her on Instagram.",
+    "url": "https://myrecommendation.com/toey.html",
+    "name": "Toey",
+    "image": "https://myrecommendation.com/images/instructors/toey/standing-backbend-web.webp",
+    "image_alt": "Toey practicing a standing backbend",
+    "width": 1100,
+    "height": 1410
+  },
+  "venom-lagree.html": {
+    "kind": "studio",
+    "title": "Venom Lagree | Naperville, Wheaton & Warrenville | REC",
+    "description": "Meet Victoria and the Venom Lagree community in Warrenville, Wheaton and Naperville. Explore Dani and Kristen’s stories, studio photos and class links.",
+    "url": "https://myrecommendation.com/venom-lagree.html",
+    "name": "Venom Lagree",
+    "image": "https://myrecommendation.com/images/studios/venom/wheaton.webp",
+    "image_alt": "Venom Lagree’s bright Wheaton studio with rows of Lagree machines",
+    "width": 1000,
+    "height": 750
+  },
+  "weekend-lineup.html": {
+    "kind": "page",
+    "title": "Weekend Lineup January 1–3, 2027 | Naperville Yoga, Pilates & Fitness | REC",
+    "description": "Discover the REC Weekend Lineup for January 1–3: local instructors, classes and studio booking links across Naperville and the western suburbs.",
+    "url": "https://myrecommendation.com/weekend-lineup.html",
+    "name": "New Year’s weekend lineup",
+    "image": "https://myrecommendation.com/images/weekend-lineup/2027-01-01/cover-web.webp",
+    "image_alt": "REC Weekend Lineup January 1–3, 2027",
+    "width": 1080,
+    "height": 1350
+  },
+  "yoga-by-degrees.html": {
+    "kind": "studio",
+    "title": "Yoga by Degrees: Meet Wheaton’s Instructors | REC",
+    "description": "Meet Jen B and Dani at Yoga by Degrees Wheaton, read Kristen’s recommendation for Jen, and explore Wheaton, Downers Grove, and Western Springs classes.",
+    "url": "https://myrecommendation.com/yoga-by-degrees.html",
+    "name": "Yoga by Degrees. Meet the instructors",
+    "image": "https://myrecommendation.com/images/studios/yoga-by-degrees/class-optimized.webp",
+    "image_alt": "Students practicing seated yoga poses with an instructor at Yoga by Degrees",
+    "width": 1200,
+    "height": 606
+  },
+  "yoga-fitness-instructors-wheaton.html": {
+    "kind": "page",
+    "title": "Yoga & Fitness Instructors in Wheaton, IL | REC",
+    "description": "Meet Mel, Dani, and Kristen Richter in Wheaton. Explore yoga, Yoga Sculpt, and Lagree, with instructor profiles, studio locations, and booking links.",
+    "url": "https://myrecommendation.com/yoga-fitness-instructors-wheaton.html",
+    "name": "Find yoga & fitness instructors in Wheaton.",
+    "image": "https://myrecommendation.com/images/instructors/mel/spotlight-cover.webp",
+    "image_alt": "Mel in her original REC instructor feature",
+    "width": 640,
+    "height": 1136
+  },
+  "yoga-instructors-downers-grove.html": {
+    "kind": "page",
+    "title": "Yoga Instructors in Downers Grove, IL | REC",
+    "description": "Meet yoga instructors in Downers Grove: Jazmin Esparza, Danai, and Claudine Beeson. Explore photos, profiles, local teaching options, and booking links.",
+    "url": "https://myrecommendation.com/yoga-instructors-downers-grove.html",
+    "name": "Find yoga instructors in Downers Grove.",
+    "image": "https://myrecommendation.com/images/instructor-photos/1-optimized.webp",
+    "image_alt": "Jazmin Esparza demonstrating a yoga balance pose outdoors",
+    "width": 830,
+    "height": 1200
+  },
+  "yoga-instructors-glen-ellyn-lisle.html": {
+    "kind": "page",
+    "title": "Yoga Instructors in Glen Ellyn & Lisle, IL | REC",
+    "description": "Meet Mel and Sam, explore DRIPYOGA in Glen Ellyn and Saha Yoga in Lisle, and follow official studio links to find your next yoga class.",
+    "url": "https://myrecommendation.com/yoga-instructors-glen-ellyn-lisle.html",
+    "name": "Find yoga instructors in Glen Ellyn & Lisle.",
+    "image": "https://myrecommendation.com/images/instructors/sue/reel-cover.jpg",
+    "image_alt": "Sue’s original REC instructor reel cover",
+    "width": 361,
+    "height": 640
+  },
+  "yoga-sculpt-instructors.html": {
+    "kind": "page",
+    "title": "Yoga Sculpt instructors in Wheaton & La Grange | REC",
+    "description": "Meet Jen Briguglio, Krystal Sanchez and Jax. Compare Yoga Sculpt instructors in Wheaton and La Grange and find studio booking links.",
+    "url": "https://myrecommendation.com/yoga-sculpt-instructors.html",
+    "name": "Yoga Sculpt instructors in Wheaton & La Grange",
+    "image": "https://myrecommendation.com/images/instructors/rec-profiles/jen-briguglio.webp",
+    "image_alt": "Jen Briguglio",
+    "width": 675,
+    "height": 1200
+  },
+  "yogasix-downers-grove.html": {
+    "kind": "studio",
+    "title": "YogaSix Downers Grove Instructors & Class Booking | REC",
+    "description": "Discover Danai, a featured YogaSix Downers Grove instructor. Explore their REC page, recommend your teacher, and find official studio booking links.",
+    "url": "https://myrecommendation.com/yogasix-downers-grove.html",
+    "name": "YogaSix Downers Grove. Your next favorite teacher",
+    "image": "https://myrecommendation.com/images/instructors/danai/side-angle.webp",
+    "image_alt": "Danai practicing yoga outdoors",
+    "width": 1200,
+    "height": 800
+  },
+  "yogasix-naperville.html": {
+    "kind": "studio",
+    "title": "YogaSix Naperville Instructors & Class Booking | REC",
+    "description": "Discover Sam, a featured YogaSix Naperville instructor. Explore their REC page, recommend your teacher, and find official studio booking links.",
+    "url": "https://myrecommendation.com/yogasix-naperville.html",
+    "name": "YogaSix Naperville. Your next favorite teacher",
+    "image": "https://myrecommendation.com/images/instructors/sam/yoga.webp",
+    "image_alt": "Sam practicing yoga in a sunlit studio",
+    "width": 1200,
+    "height": 1111
+  },
+  "yogasix.html": {
+    "kind": "studio",
+    "title": "YogaSix Naperville & Downers Grove Instructors | REC",
+    "description": "Discover YogaSix instructors in Naperville and Downers Grove. Explore REC instructor pages, real recommendations, and official class schedule links.",
+    "url": "https://myrecommendation.com/yogasix.html",
+    "name": "Find your flow. Find your people",
+    "image": "https://myrecommendation.com/images/instructors/sam/yoga.webp",
+    "image_alt": "Sam practicing yoga in a sunlit studio",
+    "width": 1200,
+    "height": 1111
+  }
+}
